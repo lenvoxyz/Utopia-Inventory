@@ -9,7 +9,7 @@ Free and open source, made by **Utopia Development**.
 ![License](https://img.shields.io/badge/License-GPL--3.0-6659DF?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-1.0.0-6659DF?style=flat-square)
 
-<img src="https://cdn.discordapp.com/attachments/1524378961247993997/1579668398038847540/5b64cc45-e2f5-40ff-bc2c-6af9cbd23072.png?ex=6b1aa696&is=6b195516&hm=409ad73abec5accaed2daee21ddb1b5fe9ea09fdbf4ccdc6bb33e14e21ffff61&" alt="Utopia Inventory Preview" width="900">
+<img src="https://media.discordapp.net/attachments/1516691343072563273/1582036610655060150/Utopia-Inventory-Preview.png?ex=6b2149e8&is=6b1ff868&hm=09cd27ad022e0cc3c3cc25662e783fe32540782de7bf74a590bc577bedd38c3b&quality=lossless" alt="Utopia Inventory Preview" width="900">
 
 </div>
 
